@@ -3,33 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="CSS/style.css">
-    <title>JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Framework BootStrap</title>
 </head>
 <body>
-    <div>
-        <input type="text" name="edtnum1" id="edtnum1" placeholder="DIGITE O 1º NÚMERO">
-        <input type="text" name="edtnum2" id="edtnum2" placeholder="DIGITE O 2º NÚMERO">
+    
+    <div class="container">
+        <div class="row mt-3">
+            <div class="col-sm-3">
+                <div class="card" style="width: 18rem;">
+                <img src="syrax (@s4crifalso) on X.jfif" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+                </div>
+            </div>
 
-        <button onclick="calcular()" name="btncalcular" id="btncalcular">CALCULAR</button>
+            <div class="col-sm-3">
+                <div class="card border-success mb-3" style="max-width: 18rem;">
+                    <div class="card-header">Header</div>
+                    <div class="card-body text-success">
+                        <h5 class="card-title">Success card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                </div>
+            </div>
 
-        <div name="resultado" id="resultado"></div>
+            <div class="col-sm-3">
+                <div class="card border-danger mb-3" style="max-width: 18rem;">
+                    <div class="card-header">Header</div>
+                    <div class="card-body text-danger">
+                        <h5 class="card-title">Danger card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-3">
+                <div class="card border-warning mb-3" style="max-width: 18rem;">
+                    <div class="card-header">Header</div>
+                    <div class="card-body">
+                        <h5 class="card-title">Warning card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <div>
-        <h1>TABUADA DO</h1>
-        <input type="text" name="edtnumero" id="edtnumero" placeholder="Digite o Número da Tabuada">        
-        <button onclick="exibirTabuada()" name="btntabuada" id="btntabuada">EXIBIR TABUADA</button>
-        <div name="mostratabuada" id="mostratabuada"></div>
-    </div>
-
-    <div>
-        <h1>QUAL NÚMERO É MAIOR?</h1>
-        <input type="text" name="edtnum3" id="edtnum3" placeholder="Digite Um Número">
-        <input type="text" name="edtnum4" id="edtnum4" placeholder="Digite Outro Número">
-        <button onclick="verificaMaior()" name="btnmaior" id="btnmaior">Verifica Maior Número</button>
-        <div name="maiornumero" id="maiornumero"></div>
-    </div>
-    <script src="JS/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
